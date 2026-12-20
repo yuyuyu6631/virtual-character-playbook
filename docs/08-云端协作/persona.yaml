@@ -44,7 +44,7 @@ wardrobe_makeup_hair:
 life_schedule_ref: "生活日程表.md（选题从日程事件派生，不凭空想题）"
 
 voice:
-  priority: [视频模型原生音频第一（提示词里做声音导演）, Gemini TTS备用, 本地GPT-SoVITS克隆最后]
+  priority: [视频模型原生音频第一（提示词里做声音导演）, VoxCPM2参考克隆/Gemini TTS备用（2026-12-21用户推荐x-half/voice-clone-tts，已审查试生成成功，替换本地克隆位）, 本地GPT-SoVITS退役备用]
   direction: [本人中文原声口型同步, 非朗读非配音, 语速略快不均匀句尾下落, 真实呼吸停顿, 真笑噗嗤气息抖, 手机麦质感, 环境音打底]
   user_bother_rule: "用户不再逐条试听，自主迭代，有明显突破再汇报"
 
