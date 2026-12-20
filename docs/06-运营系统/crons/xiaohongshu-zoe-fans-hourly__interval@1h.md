@@ -10,10 +10,8 @@ schedule:
   at: 2026-12-20T21:37:44
   every: 1h
 delivery:
-  - chat_id: bdb20c6e-462e-4934-995f-1c386ee3097d
 metadata:
   tags: [cron:automatic-interval-anchor]
-  originating_chat_context_json: '{"chat_id":"bdb20c6e-462e-4934-995f-1c386ee3097d","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5919f2ec20436e92"}'
   presentation_locale: zh-CN
 ---
 每小时监控小红书账号 ZOE 的粉丝互动，持续跟粉丝互动（2026-12-20用户要求：一个小时内监控一次）。先读 persona.yaml 粉丝互动规则与粉丝档案 ~/workspace/goals/ip/hidden_files/粉丝档案.md。
