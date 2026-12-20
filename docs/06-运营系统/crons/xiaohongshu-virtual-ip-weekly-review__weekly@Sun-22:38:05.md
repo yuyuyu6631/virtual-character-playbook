@@ -11,10 +11,8 @@ schedule:
   dow: [Sun]
 timeout_secs: 7200
 delivery:
-  - chat_id: bdb20c6e-462e-4934-995f-1c386ee3097d
 metadata:
   tags: [cron:timing-window-start:22:15:00, cron:timing-window:1800s]
-  originating_chat_context_json: '{"chat_id":"bdb20c6e-462e-4934-995f-1c386ee3097d","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5919f2ec20436e92"}'
   presentation_locale: zh-CN
 ---
 对小红书账号「ZOE」做每周复盘与对标学习，长期自动迭代运营。第一阶段目标1000真实粉丝，在此之前一直运营。先读 persona.yaml、生活日程表、特征生长档案、粉丝档案、GOAL.md、对标博主库、资产库索引、运营日志、库存清单。
