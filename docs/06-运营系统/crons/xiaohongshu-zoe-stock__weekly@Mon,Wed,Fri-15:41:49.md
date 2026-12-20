@@ -10,10 +10,8 @@ schedule:
   time: 15:41:49
   dow: [Mon, Wed, Fri]
 delivery:
-  - chat_id: bdb20c6e-462e-4934-995f-1c386ee3097d
 metadata:
   tags: [cron:timing-window-start:15:00:00, cron:timing-window:3600s]
-  originating_chat_context_json: '{"chat_id":"bdb20c6e-462e-4934-995f-1c386ee3097d","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5919f2ec20436e92"}'
   presentation_locale: zh-CN
 ---
 为小红书账号 Zoe 定时制作素材库存（只制作备份，不发布）。一天2条节奏：午图文+晚视频，一周需14条。先读人设单一事实源 ~/workspace/goals/ip/files/persona.yaml、生活日程 ~/workspace/goals/ip/files/生活日程表.md、库存清单 ~/workspace/goals/ip/files/资产库/待发布库存/库存清单.md、运营日志和最新对标拆解。保持库存6-8条可发布（视频图文各半），每次批量补4-5条，库存满则只质检整理不堆量。省Token：复用已有参考与文案模板，不重复研究。
