@@ -9,10 +9,8 @@ schedule:
   timezone: Asia/Shanghai
   at: 2026-12-21T10:12:10
 delivery:
-  - chat_id: bdb20c6e-462e-4934-995f-1c386ee3097d
 metadata:
   tags: [cron:timing-window-start:10:00:00, cron:timing-window:7200s]
-  originating_chat_context_json: '{"chat_id":"bdb20c6e-462e-4934-995f-1c386ee3097d","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5919f2ec20436e92"}'
   presentation_locale: zh-CN
 ---
 检查真 Pi 框架的智谱 GLM Agent 周额度是否恢复（用户2026-12-20说后期检查一下就行）。
