@@ -10,10 +10,8 @@ schedule:
   time: 19:20:46
 timeout_secs: 7200
 delivery:
-  - chat_id: bdb20c6e-462e-4934-995f-1c386ee3097d
 metadata:
   tags: [cron:timing-window-start:19:02:17, cron:timing-window:1800s]
-  originating_chat_context_json: '{"chat_id":"bdb20c6e-462e-4934-995f-1c386ee3097d","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5919f2ec20436e92"}'
   presentation_locale: zh-CN
 ---
 独立运营小红书账号 ZOE 晚间场：有独立审美、有个人特色、有生活轨迹、有情绪感染力、有持续成长能力的原创女性虚拟IP。第一阶段目标1000真实粉丝，在此之前一直运营。一天2条节奏：中午图文（午间任务）+晚上视频（本任务，19:30-21:30高峰窗口内随机偏移几分钟发布，不卡整点）。用户授权自主运营，无需逐条审核，用户不定期抽查。先读人设单一事实源 ~/workspace/goals/ip/files/persona.yaml、生活日程表、库存清单、运营日志；对标库/平台规则/审计按需读，不重复读大报告省Token。人物参考图在 ~/workspace/goals/ip/files/人物参考图/。
