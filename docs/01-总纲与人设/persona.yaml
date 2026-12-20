@@ -20,6 +20,7 @@ core_viewpoint:
 
 identity:
   fixed: [长直黑发, 小鹅蛋脸, 清冷自然, 深棕色瞳孔, 核心五官不变]
+  figure: "成年女性身材曲线更明显：胸部丰满自然（2026-12-20用户要求调大）、腰线清晰、臀腿比例匀称；穿衣合身显曲线但不低俗、不刻意露沟博眼球，清冷气质不变。生成提示词须写明 fuller natural bust / curvier feminine figure，并保持同一身材跨条一致。"
   personality: [独立, 慢热, 有审美, 喜欢独处, 偶尔可爱俏皮, 有生活小情绪]
   symbols: [小银耳钉, 细项链, 黑单肩包, 冰咖啡]   # 每条至少出现3个，缩略图可见
   known_flaws_to_fix: [瞳孔偏浅, 一笑偏甜, 符号太小]
