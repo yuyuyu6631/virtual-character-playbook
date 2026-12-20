@@ -8,6 +8,7 @@
 
 - [docs/01-总纲与人设/GOAL-运营总纲.md](docs/01-总纲与人设/GOAL-运营总纲.md)
 - [docs/01-总纲与人设/persona.yaml](docs/01-总纲与人设/persona.yaml)
+- [docs/01-总纲与人设/三方同步协议.md](docs/01-总纲与人设/三方同步协议.md)
 - [docs/01-总纲与人设/特征生长档案.md](docs/01-总纲与人设/特征生长档案.md)
 - [docs/01-总纲与人设/生活日程表.md](docs/01-总纲与人设/生活日程表.md)
 - [docs/02-对标研究/对标博主库.md](docs/02-对标研究/对标博主库.md)
@@ -45,6 +46,7 @@
 - [docs/06-运营系统/crons/xiaohongshu-zoe-fans-hourly__interval@1h.md](docs/06-运营系统/crons/xiaohongshu-zoe-fans-hourly__interval@1h.md)
 - [docs/06-运营系统/crons/xiaohongshu-zoe-noon-image__daily@12:06:23.md](docs/06-运营系统/crons/xiaohongshu-zoe-noon-image__daily@12:06:23.md)
 - [docs/06-运营系统/crons/xiaohongshu-zoe-stock__weekly@Mon,Wed,Fri-15:41:49.md](docs/06-运营系统/crons/xiaohongshu-zoe-stock__weekly@Mon,Wed,Fri-15:41:49.md)
+- [docs/06-运营系统/crons/zoe-three-way-sync-daily__daily@23:50:24.md](docs/06-运营系统/crons/zoe-three-way-sync-daily__daily@23:50:24.md)
 - [docs/06-运营系统/定时任务分工.md](docs/06-运营系统/定时任务分工.md)
 - [docs/07-运营记录/历史资源清单.md](docs/07-运营记录/历史资源清单.md)
 - [docs/07-运营记录/粉丝档案-脱敏版.md](docs/07-运营记录/粉丝档案-脱敏版.md)
