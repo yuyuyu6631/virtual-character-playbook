@@ -1,31 +1,68 @@
-# 虚拟角色创作手册
+# Virtual Character Playbook — Zoe 完整创作档案
 
-用一张角色卡、一张经过审核的首帧和三个镜头，做一条 10 秒竖屏短片。示例主角「灯豆」是一只在雨夜修补星光的陶瓷小机械鸟。全程只用虚构或明确获授权的角色。
+一个 AI 虚拟个人 IP 从 0 开始的全部创作与运营资料：人设、核心观点、对标研究、设计审计、平台规则、资产库、库存文案、定时任务体系与运营记录。
 
-## 第一条短片 · 把星光送回去
+核心观点：**一个人过，也不能凑合。**
 
-1. **先定角色。** 复制[角色卡](templates/character.md)到本地工作区。写下三个不变特征、一个习惯动作和一个禁区。让观众即使关掉声音也能认出它。
-2. **再选参考。** 按[导入清单](templates/muse.md)审查来源。在相同光照下做正面、侧面和四分之三视图。挑一张轮廓清晰、翅膀不被遮挡的图作为基准。左右位置以角色自身为准。一次只改一个变量，保留选中版本的模型、种子和提示词。固定种子也需要逐帧检查。
-3. **做首帧。** 按[分镜表](templates/storyboard.md)为每个镜头画一张 9∶16 首帧。提示词沿用角色卡里的固定描述，只替换场景、动作和景别。把三个首帧缩成手机缩略图，检查轮廓、颜色和道具能否接上。
-4. **让首帧动起来。** 按[图生视频说明](third-party/comfy/README.md)加载本地参考，先试单个动作，再剪成 2、5、3 秒。发生翅膀增生或花纹漂移时，缩小动作幅度，回到通过审核的首帧重试。
-5. **最后审片。** 静音看一遍故事，开声再查人声、配乐和字幕。逐镜核对首尾帧，确认画面没有无意出现的姓名、标志或背景信息。按目标平台要求启用 AI 标识，并在说明中注明虚构与生成内容。人工确认后单条发布。
+## 目录
 
-## 个人账号的第一周
+- [docs/01-总纲与人设/GOAL-运营总纲.md](docs/01-总纲与人设/GOAL-运营总纲.md)
+- [docs/01-总纲与人设/persona.yaml](docs/01-总纲与人设/persona.yaml)
+- [docs/01-总纲与人设/特征生长档案.md](docs/01-总纲与人设/特征生长档案.md)
+- [docs/01-总纲与人设/生活日程表.md](docs/01-总纲与人设/生活日程表.md)
+- [docs/02-对标研究/对标博主库.md](docs/02-对标研究/对标博主库.md)
+- [docs/02-对标研究/对标博主研究.md](docs/02-对标研究/对标博主研究.md)
+- [docs/02-对标研究/随机女性主页观摩.md](docs/02-对标研究/随机女性主页观摩.md)
+- [docs/02-对标研究/首周复盘与拆解.md](docs/02-对标研究/首周复盘与拆解.md)
+- [docs/03-设计与平台/ZOE主页设计.md](docs/03-设计与平台/ZOE主页设计.md)
+- [docs/03-设计与平台/平台规则与推送逻辑.md](docs/03-设计与平台/平台规则与推送逻辑.md)
+- [docs/03-设计与平台/设计优化审计.md](docs/03-设计与平台/设计优化审计.md)
+- [docs/03-设计与平台/账号优化图纸-思路整理.md](docs/03-设计与平台/账号优化图纸-思路整理.md)
+- [docs/04-资产库/00-资产库索引.md](docs/04-资产库/00-资产库索引.md)
+- [docs/04-资产库/BGM调研.md](docs/04-资产库/BGM调研.md)
+- [docs/04-资产库/GPT-SoVITS本地部署记录.md](docs/04-资产库/GPT-SoVITS本地部署记录.md)
+- [docs/04-资产库/参考-CRATOX-AI-UGC-Workkit.md](docs/04-资产库/参考-CRATOX-AI-UGC-Workkit.md)
+- [docs/04-资产库/开源Agent资源与SuperIdea.md](docs/04-资产库/开源Agent资源与SuperIdea.md)
+- [docs/04-资产库/开源参考图-LICENSES.md](docs/04-资产库/开源参考图-LICENSES.md)
+- [docs/04-资产库/开源参考图-资源库清单.md](docs/04-资产库/开源参考图-资源库清单.md)
+- [docs/04-资产库/开源语音方案调研.md](docs/04-资产库/开源语音方案调研.md)
+- [docs/04-资产库/视频替代路线调研.md](docs/04-资产库/视频替代路线调研.md)
+- [docs/04-资产库/视频生成模板-一镜到底.md](docs/04-资产库/视频生成模板-一镜到底.md)
+- [docs/04-资产库/音乐清单与授权.md](docs/04-资产库/音乐清单与授权.md)
+- [docs/05-库存与文案/2026-12-21-图文01-海边独处日记01/发布文案.md](docs/05-库存与文案/2026-12-21-图文01-海边独处日记01/发布文案.md)
+- [docs/05-库存与文案/2026-12-22-图文02-咖啡店窗边/发布文案.md](docs/05-库存与文案/2026-12-22-图文02-咖啡店窗边/发布文案.md)
+- [docs/05-库存与文案/2026-12-22-视频-照片动态化-咖啡店/make_photo_video.py](docs/05-库存与文案/2026-12-22-视频-照片动态化-咖啡店/make_photo_video.py)
+- [docs/05-库存与文案/2026-12-22-视频-照片动态化-咖啡店/发布文案.md](docs/05-库存与文案/2026-12-22-视频-照片动态化-咖啡店/发布文案.md)
+- [docs/05-库存与文案/2026-12-23-图文03-下楼买冰咖啡/发布文案.md](docs/05-库存与文案/2026-12-23-图文03-下楼买冰咖啡/发布文案.md)
+- [docs/05-库存与文案/2026-12-24-图文04-法式条纹/候选首图/选优说明.md](docs/05-库存与文案/2026-12-24-图文04-法式条纹/候选首图/选优说明.md)
+- [docs/05-库存与文案/2026-12-24-图文04-法式条纹/发布文案.md](docs/05-库存与文案/2026-12-24-图文04-法式条纹/发布文案.md)
+- [docs/05-库存与文案/2026-12-25-图文05-居家窗边/发布文案.md](docs/05-库存与文案/2026-12-25-图文05-居家窗边/发布文案.md)
+- [docs/05-库存与文案/历史-海边视频发布文案.md](docs/05-库存与文案/历史-海边视频发布文案.md)
+- [docs/05-库存与文案/库存清单.md](docs/05-库存与文案/库存清单.md)
+- [docs/06-运营系统/crons/pi-glm-quota-check__runonce@2026-12-21T10:12:10.md](docs/06-运营系统/crons/pi-glm-quota-check__runonce@2026-12-21T10:12:10.md)
+- [docs/06-运营系统/crons/xiaohongshu-virtual-ip-daily__daily@19:20:46.md](docs/06-运营系统/crons/xiaohongshu-virtual-ip-daily__daily@19:20:46.md)
+- [docs/06-运营系统/crons/xiaohongshu-virtual-ip-weekly-review__weekly@Sun-22:38:05.md](docs/06-运营系统/crons/xiaohongshu-virtual-ip-weekly-review__weekly@Sun-22:38:05.md)
+- [docs/06-运营系统/crons/xiaohongshu-zoe-fans-hourly__interval@1h.md](docs/06-运营系统/crons/xiaohongshu-zoe-fans-hourly__interval@1h.md)
+- [docs/06-运营系统/crons/xiaohongshu-zoe-noon-image__daily@12:06:23.md](docs/06-运营系统/crons/xiaohongshu-zoe-noon-image__daily@12:06:23.md)
+- [docs/06-运营系统/crons/xiaohongshu-zoe-stock__weekly@Mon,Wed,Fri-15:41:49.md](docs/06-运营系统/crons/xiaohongshu-zoe-stock__weekly@Mon,Wed,Fri-15:41:49.md)
+- [docs/06-运营系统/定时任务分工.md](docs/06-运营系统/定时任务分工.md)
+- [docs/07-运营记录/历史资源清单.md](docs/07-运营记录/历史资源清单.md)
+- [docs/07-运营记录/粉丝档案-脱敏版.md](docs/07-运营记录/粉丝档案-脱敏版.md)
+- [docs/07-运营记录/运营日志.md](docs/07-运营记录/运营日志.md)
+- [playbook-通用版/README.md](playbook-通用版/README.md)
+- [playbook-通用版/docs/01-persona模板.md](playbook-通用版/docs/01-persona模板.md)
+- [playbook-通用版/docs/02-核心观点方法.md](playbook-通用版/docs/02-核心观点方法.md)
+- [playbook-通用版/docs/03-构图硬规则.md](playbook-通用版/docs/03-构图硬规则.md)
+- [playbook-通用版/docs/04-标题红线.md](playbook-通用版/docs/04-标题红线.md)
+- [playbook-通用版/docs/05-视频避AI感.md](playbook-通用版/docs/05-视频避AI感.md)
+- [playbook-通用版/docs/06-照片动态化.md](playbook-通用版/docs/06-照片动态化.md)
+- [playbook-通用版/docs/07-定时任务体系.md](playbook-通用版/docs/07-定时任务体系.md)
+- [playbook-通用版/docs/08-风控合规.md](playbook-通用版/docs/08-风控合规.md)
+- [playbook-通用版/templates/persona.example.yaml](playbook-通用版/templates/persona.example.yaml)
+- [素材清单.md](素材清单.md)
+- [脱敏清单.md](脱敏清单.md)
 
-账号简介示例：「灯豆的雨夜修理铺｜每集修好一件小东西｜虚构角色，AI 辅助制作」。首条标题可用「捡到一颗漏光的星星，该怎么补？」封面只留下灯豆和一道裂缝。
-
-| 时间 | 只做一件事 | 记录 |
-| --- | --- | --- |
-| 第一天 | 检查权利并手动发布一条 | 标题、封面版本、发布时间 |
-| 第二天 | 看前两秒留存和完播情况 | 观众在哪个动作离开，有没有看懂结尾 |
-| 第七天 | 为下一条只改一个变量 | 例如先展示裂缝，再让灯豆出场 |
-
-只记录汇总观察，不收集观众身份。不批量发布，不接账号，不在仓库中存放素材。即使允许展示，也应另行确认是否允许公开再分发。
-
-## 参考与许可
-
-- 图像到视频选用 [ComfyUI 官方工作流库](https://github.com/Comfy-Org/workflow_templates) 的 Wan 2.2 5B 模板。仓库只收录一个工作流 JSON，来源和独立许可见[第三方说明](third-party/comfy/README.md)。
-- 参考 [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) 的文案、镜头、声音与字幕分工，将每一步改为人工检查。
-- [Postiz](https://github.com/gitroomhq/postiz-app) 与 [postiz-agent](https://github.com/gitroomhq/postiz-agent) 用于了解排程和草稿管理。两者采用 AGPL，本文只给出链接。未引入以上排程或剪辑项目的代码。
-
-原创指南和空白模板采用 [MIT](LICENSE)。第三方工作流单列许可。模型、素材、人物授权及生成结果各自核对，不能从本仓库许可推断其用途。
+## 说明
+- `playbook-通用版/` 为脱敏通用方法论，可直接复用到新角色。
+- 人物照片/视频素材未入库，清单见 素材清单.md。
+- 脱敏处理见 脱敏清单.md。
