@@ -64,14 +64,23 @@ wardrobe_makeup_hair:
     qc_compliance_temperament: "质检在九项自检外加合规与气质项，逐图核四点：露肤程度在允许清单内、姿势表情自然不挑逗、标题文案话题无擦边卖点、清冷气质与符号物仍成立；任一越界整组退回。首图仍人物1/3-1/2脸≤1/6，靠造型与场景叙事吸引点击，不靠怼身材特写。"
     data_test: "每条打流量向造型标签（造型方向/露肤元素/妆容档位），与同周非流量向作品对照观看量（点击弱信号，无曝光数据不编造点击率）/赞藏评/净涨粉，周日复盘归因决定频率增减。"
     downgrade_rule: "出现限流迹象（审核异常/仅自己可见/违规限流通知/流量较同类骤降）立即降档：暂停新增流量向排期、已入库未发流量向降备选、汇报用户，周日复盘归因确认安全后再恢复。"
-  pinned_outfit_insight_c58:   # 2026-12-22 C58 用户洞察：置顶服装很吸引男性所以能热门，继续优化设计风格
-    observation: "置顶帖为全号流量涨粉引擎（13:40观看1900最高）；置顶组服装=01墨绿合身运动上衣全身/03深灰合身针织裙/05雾蓝合身针织，共同点：合身显腰线曲线、颜色与背景拉开对比、面料质感可辨、中远景展示整套（C56）。"
-    attribution_discipline: "用户洞察+待验证假设：无曝光/点击/粉丝性别后台数据，不编造男性占比或点击率；用同风格新组vs非同风格组对照观看/赞藏评/净涨粉，周日复盘归因，样本不足不下永久结论。"
-    design_direction: [修身显曲线剪裁, 腰线清晰收腰或高腰下装, 颜色对比（深色或低饱和点缀与背景明度/色相拉开）, 面料质感写进提示词（针织纹理/垂坠感/克制光泽）, 整套完整度（上衣下装鞋包配饰成套）, 中远景全身或大半身展示整套不怼局部]
-    prompt_wording: "fitted silhouette with clearly defined waistline, color contrast against background, visible knit/fabric texture, complete coordinated outfit, medium-long shot showing full outfit; tasteful, cool and elegant, not vulgar"
-    guardrails: "与C33流量向合并：吸睛靠剪裁配色质感整套，不靠露肤堆叠；清冷不低俗、不露点不透视不刻意挤胸露沟特写、不低俗姿势挑逗表情、不标题党擦边；C47每次服装不同、14天整套不重复照守，置顶同风格指设计语言不是复制同一套。"
-    qc: "质检加服装设计项：剪裁合身腰线可见、配色与背景有对比、面料质感可辨、整套完整、与上一条差异注明；宽松遮身材/配色糊进背景/整套散乱退回或降级。"
-    learning_assignment: "Gemini G22/Dot D21/连接协作对比分析其他博主服装设计（剪裁配色面料轮换整套），交付方法条目进参数质检+下一批轮换提案，周日复盘验收；暂停生图期间只交方法。"
+  pinned_outfit_insight_c58:   # 2026-12-22 C58用户洞察+C59修正：不是修身腰线，是男性吸引驱动框架
+    observation: "置顶帖为全号流量涨粉引擎（13:40观看1900最高）；置顶组服装=01墨绿运动上衣全身/03深灰针织裙/05雾蓝针织，中远景整套展示（C56）。"
+    attribution_discipline: "用户洞察+待验证假设：无曝光/点击/粉丝性别后台数据，不编造男性占比或点击率；修身腰线降级为比例对比的表层信号之一、非主因；用同框架新组vs非同框架组对照观看/赞藏评/净涨粉，周日复盘归因。"
+    male_attraction_drivers_c59:
+      first_glance_capture: "缩略图瞬间抓眼：人物背景明度色相对比、整套轮廓完整、脸与身形同框可辨，先赢停留"
+      health_vitality: "运动感气血感、姿态挺拔舒展、皮肤通透、头发量感，传递健康生命力"
+      proportion_contrast: "肩腰胯腿线条与上下装比例一眼可读（短上衣/高腰/裙长鞋跟），腰线只是其中一环"
+      reveal_conceal_balance: "只留一个焦点（肩颈锁骨/腰线/腿线三选一），其余包裹克制，藏住才有想象与高级感"
+      aloof_approachable_tension: "清冷不讨好不谄媚的疏离感+真实生活场景与偶尔柔软表情的可接近信号；不缺人陪即核心观点吸引力"
+      novelty_scarcity: "每次服装妆容场景有新意（C47），审美与状态不随处可见，不重复不廉价"
+      lifestyle_aspiration: "干净有品质感的生活半径（海边/书店/居家），服装是生活方式证据"
+      pose_gaze: "舒展打开姿态、回头侧目短暂对视时机、动作有生活理由，忌僵硬摆拍与挑逗"
+    design_direction: "每组注明主打2-3个驱动及实现方式；颜色对比/面料质感/整套完整度为抓取与质感的载体，修身仅服务比例对比不单独堆"
+    prompt_wording: "eye-catching at thumbnail size, healthy energetic posture, clear body proportion contrast, one tasteful focal point with rest covered, cool aloof expression with approachable lifestyle scene, complete coordinated outfit, medium-long shot; tasteful, elegant, not vulgar"
+    guardrails: "与C33流量向合并：吸引靠状态比例张力生活感，不靠露肤堆叠；清冷不低俗、不露点不透视不刻意挤胸露沟特写、不低俗姿势挑逗表情、不标题党擦边；C47每次服装不同、14天整套不重复照守。"
+    qc: "质检加驱动项：主打驱动是否成立（抓取/活力/比例/露藏/张力/新鲜/向往/姿势眼神逐项判）、焦点是否唯一、疏离可接近是否平衡；只修身无驱动、焦点堆叠、讨好谄媚或全露廉价退回或降级。"
+    learning_assignment: "Gemini G22/Dot D21/连接协作按C59驱动框架对比分析其他博主服装设计，交付方法条目进参数质检+下一批轮换提案，周日复盘验收；暂停生图期间只交方法。"
   cosplay_reference_c43:   # 2026-12-21 C43 用户分享 cospie.xyz 参考：成人cosplay站，只学方法不取素材
     source_note: "该站为18+成人cosplay内容站（年龄门后内容未取用）：不下载、不复制脸/图/视频、不复制动漫游戏IP角色造型与名称、不学露骨尺度。"
     usable_methods: [主题造型成套完整度（服装+发型+妆容+配饰+场景同主题）, 组图结构全身主体→半身→造型细节→侧背影收尾人物图为主, 造型方向分类轮换便于选题与数据对照, 服装材质与剪裁细节写进提示词（面料/褶皱/配饰位置）]
